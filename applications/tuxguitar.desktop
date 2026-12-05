@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Exec=/home/bloodsplatts/.opt/Tuxguitar/tuxguitar.sh
+Name=TuxGuitar
+Icon=tuxguitar
+Hidden=true
