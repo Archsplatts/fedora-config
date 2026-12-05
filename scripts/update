@@ -1,0 +1,2 @@
+#!/bin/sh
+foot sh -c "sudo dnf upgrade --refresh; echo; echo 'Appuyer sur une touche pour quitter...'; read -sn1"
