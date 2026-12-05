@@ -65,7 +65,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 	"timeshift"
 	"ubuntu-nerd-fonts"
 	"ubuntumono-nerd-fonts"
-	"webwit2gtk"
+	"webkit2gtk"
 	"xarchiver"
 	"yazi"
 	"zathura"
@@ -83,7 +83,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 sudo dnf install -y dnf-plugins-core
 sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
-sudo dnf install brave-origin
+sudo dnf install -y brave-origin
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[5/6] Copie des dotfiles${NC}"
