@@ -1,0 +1,128 @@
+#!/bin/bash
+
+set -euo pipefail
+
+VERT='\033[0;32m'
+JAUNE='\033[1;33m'
+NC='\033[0m'
+
+echo -e "${VERT}                                   ▄▄                    ${NC}"
+echo -e "${VERT}                  █▄                ██       █▄  █▄      ${NC}"
+echo -e "${VERT}       ▄          ██                ██      ▄██▄▄██▄     ${NC}"
+echo -e "${VERT} ▄▀▀█▄ ████▄▄███▀ ████▄ ▄██▀█ ████▄ ██ ▄▀▀█▄ ██  ██ ▄██▀█${NC}"
+echo -e "${VERT} ▄█▀██ ██   ██    ██ ██ ▀███▄ ██ ██ ██ ▄█▀██ ██  ██ ▀███▄${NC}"
+echo -e "${VERT}▄▀█▄██▄█▀  ▄▀███▄▄██ ███▄▄██▀▄████▀▄██▄▀█▄██▄██ ▄███▄▄██▀${NC}"
+echo -e "${VERT}                              ██                         ${NC}"
+echo -e "${VERT}                              ▀                          ${NC}"
+
+echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts pour Fedora!${NC}\n"
+
+if [ -t 0 ]; then
+    read -p "Appuyez sur Entrée pour continuer... "
+fi   
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[1/6] Mise à jour${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+sudo dnf upgrade --refresh
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[2/6] RPM Fusion & Terra${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
+sudo dnf swap ffmpeg-free ffmpeg --allowerasing
+sudo dnf install @multimedia --setopt=install_weak_deps=False --exclude=PackageKit-gstreamer-plugin
+sudo dnf upgrade
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[3/6] Installation des paquets${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+ PKGS=(
+	"bat"
+	"bibata-cursor-theme"
+	"btop"
+	"discord"
+	"easytag"
+	"eza"
+	"fastfetch"
+	"foot"
+	"java-25-openjdk"
+	"lact"
+	"lollypop"
+	"micro"
+	"mpv"
+	"papirus-icon-theme"
+	"qbittorrent"
+	"rofi"
+	"starship"
+	"thunar"
+	"thunar-archive-plugin"
+	"thunar-volman"
+	"timeshift"
+	"ubuntu-nerd-fonts"
+	"ubuntumono-nerd-fonts"
+	"webwit2gtk"
+	"xarchiver"
+	"yazi"
+	"zathura"
+	"zathura-pdf-mupdf"
+	"zsh"
+	"zsh-autosuggestions"
+	"zsh-syntax-highlighting"
+)
+
+sudo dnf install -y "${PKGS[@]}"
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[4/6] Brave Origin${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+sudo dnf install -y dnf-plugins-core
+sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
+sudo dnf install brave-origin
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[5/6] Copie des dotfiles${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+mkdir -p "$HOME/.local/share/applications"
+mkdir -p "$HOME/.local/share/themes"
+mkdir -p "$HOME/.opt"
+mkdir -p "$HOME/.scripts"
+mkdir -p "$HOME/Notes"
+mkdir -p "$HOME/Images/Captures"
+mkdir -p "$HOME/Images/Wallpapers"
+
+cd "$HOME/fedora-config/"
+
+cp -r "applications"/* "$HOME/.local/share/applications/"
+cp -r "config"/* "$HOME/.config/"
+cp -r "Notes"/* "$HOME/Notes/"
+cp -r "scripts"/* "$HOME/.scripts/"
+cp "crane.png" "$HOME/Images/Wallpapers/"
+cp "zshrc" "$HOME/.zshrc"
+
+chmod u+x "$HOME/.config/rofi/scripts"/*
+chmod u+x "$HOME/.scripts"/*
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[6/6] Catppuccin papirus folders${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+git clone https://github.com/catppuccin/papirus-folders.git
+cd papirus-folders
+sudo cp -r src/* /usr/share/icons/Papirus
+chmod u+x "$HOME/.scripts/papirus-folders"
+"$HOME/.scripts/papirus-folders" -C cat-mocha-blue
+
+rm -rf "$HOME/fedora-config"
+
+echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
+echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
+echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
+
+echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"

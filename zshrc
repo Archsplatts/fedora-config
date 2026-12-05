@@ -1,0 +1,37 @@
+export BAT_THEME="Catppuccin Mocha"
+export EDITOR="micro"
+export MICRO_TRUECOLOR=1
+
+#   DNF
+alias add="sudo dnf install -y"
+alias clean="sudo dnf autoremove"
+alias del="sudo dnf remove"
+alias info="dnf info"
+alias list="dnf repoquery --userinstalled > $HOME/Notes/pkgs"
+alias search="dnf search"
+alias update="sudo dnf upgrade --refresh"
+
+#   UTILS
+alias batz="bat $HOME/.zshrc"
+alias c="clear"
+alias cdt="cd $HOME/Téléchargements"
+alias ff="fastfetch"
+alias fm="yazi"
+alias ls="eza --icons --group-directories-first"
+alias rm="trash -v"
+alias svl="systemctl list-unit-files --state=enabled"
+alias zshrc="micro $HOME/.zshrc && source $HOME/.zshrc"
+
+## History file for zsh
+HISTFILE=~/.zsh_history
+HISTSIZE=10000
+SAVEHIST=10000
+
+bindkey '^[[3~' delete-char
+bindkey '^[[1;5C' forward-word  
+bindkey '^[[1;5D' backward-word  
+  
+source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh   
+
+eval "$(starship init zsh)"
