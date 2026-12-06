@@ -1,0 +1,61 @@
+(
+    // Brave Search AI
+    (
+        modifiers: [Super],
+        key: "a",
+    ): Spawn("sh -c \"brave-origin https://search.brave.com/ask\""),
+
+    // Alarm window
+    (
+        modifiers: [Super, Shift],
+        key: "a",
+    ): Spawn("sh -c \"$HOME/.config/rofi/scripts/alarm-window\""),
+
+    // File manager
+    (
+        modifiers: [Super],
+        key: "e",
+    ): Spawn("sh -c \"thunar\""),
+
+    // Update
+    (
+        modifiers: [Super],
+        key: "u",
+    ): Spawn("sh -c \"$HOME/.scripts/update\""),
+
+    // Power menu
+    (
+        modifiers: [Super],
+        key: "p",
+    ): Spawn("sh -c \"$HOME/.config/rofi/scripts/powermenu\""),
+
+    // App launcher
+    (
+        modifiers: [Super],
+        key: "d",
+    ): Spawn("sh -c \"rofi -show drun -config $HOME/.config/rofi/gnome-menu.rasi\""),
+
+    // Help
+    (
+        modifiers: [Super],
+        key: "h",
+    ): Spawn("sh -c \"$HOME/.config/rofi/scripts/help\""),
+
+    // Editor
+    (
+        modifiers: [Super],
+        key: "w",
+    ): Spawn("sh -c \"foot -e micro\""),
+
+    // Settings
+    (
+        modifiers: [Super],
+        key: "c",
+    ): Spawn("sh -c \"cosmic-settings\""),
+
+    // Web menu
+    (
+        modifiers: [Super],
+        key: "b",
+    ): Spawn("sh -c \"$HOME/.config/rofi/scripts/web-menu\""),
+)   
