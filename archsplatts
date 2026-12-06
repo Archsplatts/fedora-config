@@ -65,7 +65,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 	"timeshift"
 	"ubuntu-nerd-fonts"
 	"ubuntumono-nerd-fonts"
-	"webkit2gtk"
+	"webkit2gtk4.1"
 	"xarchiver"
 	"yazi"
 	"zathura"
@@ -75,7 +75,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 	"zsh-syntax-highlighting"
 )
 
-sudo dnf install -y "${PKGS[@]}"
+sudo dnf install -y --skip-unavailable "${PKGS[@]}"
 chsh -s /bin/zsh
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
