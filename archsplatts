@@ -76,7 +76,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 )
 
 sudo dnf install -y --skip-unavailable "${PKGS[@]}"
-chsh -s /bin/zsh
+
+chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[4/6] Brave Origin${NC}"
