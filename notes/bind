@@ -1,0 +1,13 @@
+.config/rofi/scripts/alarm-window
+
+.scripts/update
+
+.config/rofi/scripts/powermenu
+
+rofi -show drun -config .config/rofi/gnome-menu.rasi
+
+foot -e micro
+
+foot -e yazi $HOME/.config/
+
+.config/rofi/scripts/web-menu
