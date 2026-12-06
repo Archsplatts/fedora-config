@@ -102,7 +102,7 @@ cd "$HOME/fedora-config/"
 
 cp -r "applications"/* "$HOME/.local/share/applications/"
 cp -r "config"/* "$HOME/.config/"
-cp -r "Notes"/* "$HOME/Notes/"
+cp -r "notes"/* "$HOME/Notes/"
 cp -r "scripts"/* "$HOME/.scripts/"
 cp "crane.png" "$HOME/Images/Wallpapers/"
 cp "zshrc" "$HOME/.zshrc"
