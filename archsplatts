@@ -76,6 +76,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 )
 
 sudo dnf install -y "${PKGS[@]}"
+chsh -s /bin/zsh
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[4/6] Brave Origin${NC}"
