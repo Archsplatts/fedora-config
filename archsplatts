@@ -105,8 +105,9 @@ cp -r "applications"/* "$HOME/.local/share/applications/"
 cp -r "config"/* "$HOME/.config/"
 cp -r "notes"/* "$HOME/Notes/"
 cp -r "scripts"/* "$HOME/.scripts/"
-cp "crane.png" "$HOME/Images/Wallpapers/"
-cp "zshrc" "$HOME/.zshrc"
+cp catppuccin-mocha-blue+round.ron $HOME/
+cp crane.png "$HOME/Images/Wallpapers/"
+cp zshrc "$HOME/.zshrc"
 
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
