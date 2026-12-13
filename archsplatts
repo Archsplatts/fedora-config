@@ -87,6 +87,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 	"thunar"
 	"thunar-archive-plugin"
 	"thunar-volman"
+	"thunderbird"
 	"timeshift"
 	"trash-cli"
 	"ubuntu-nerd-fonts"
