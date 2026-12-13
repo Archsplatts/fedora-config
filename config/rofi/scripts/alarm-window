@@ -1,0 +1,21 @@
+#!/bin/bash
+
+options="󰔛 01' 🥩 
+󰔛 03' 🍗 
+󰔛 05' ♨️  
+󰔛 06' 🥚
+󰔛 10' 🍲
+󰔛 13' 🧀
+󰔛 20' 🥔
+󰔛 30' 🍰"
+
+selection=$(echo "$options" | rofi -dmenu -config ~/.config/rofi/alarm-window.rasi)
+
+if [[ -n "$selection" ]]; then
+    duration=$(echo "$selection" | grep -o '[0-9]*')
+    
+    # Utilisation du chemin absolu vers l'exécutable pip
+    foot bash -ic "termdown -f standard ${duration}m; echo;"
+    
+    notify-send -u critical "🍽️ A table !" "Durée : ${duration} minutes"
+fi   
