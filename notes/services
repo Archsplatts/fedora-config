@@ -33,7 +33,3 @@ rpmdb-rebuild	Reconstruction de la base RPM ; non nécessaire
 sshd	Serveur SSH ; inutile si vous n'avez pas d'accès distant
 
 avahi-daemon	Découverte mDNS (.local) ; optionnel, ne sert que pour l'impression locale ou les réseaux domestiques
-
-smartd	Surveillance santé disque ; optionnel (léger mais inutile sans alerte)
-
-lm_sensors	Capteurs de température ; optionnel
