@@ -59,6 +59,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 	"galculator"
 	"gamemode"
 	"gammastep"
+	"gnome-disk-utility"
 	"grim"
 	"GTK-NoCSD"
 	"java-25-openjdk"
