@@ -55,7 +55,7 @@
 		{
 		    "type": "os",
 		    "key": "╭─ ", 
-		    "keyColor": "green",		    
+		    "keyColor": "green"		    
 		},
 		{
 		    "type": "kernel",
@@ -70,17 +70,17 @@
 		{
 		    "type": "terminal",
 		    "key": "├─ ",
-		    "keyColor": "green",
+		    "keyColor": "green"
 		},
 		{
 		    "type": "shell",
 		    "key": "├─ ",
-		    "keyColor": "green",
+		    "keyColor": "green"
 		},
 		{
 		    "type": "wm",
 		    "key": "╰─ ",
-		    "keyColor": "green",
+		    "keyColor": "green"
 		},
 		{
 		 "type": "custom",
