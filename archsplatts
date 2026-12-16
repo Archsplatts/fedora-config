@@ -111,7 +111,6 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 )
 
 sudo dnf install -y --skip-unavailable "${PKGS[@]}"
-pip install termdown
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
