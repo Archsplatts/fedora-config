@@ -164,6 +164,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 DEL_PKGS=(
 	"asunder"
 	"atril"
+	"catfish"
 	"claws-mail"
 	"cups"
 	"cups-pk-helper"
@@ -180,6 +181,7 @@ DEL_PKGS=(
 	"system-config-printer-udev"
 	"transmission"
 	"xfburn"
+	"xfce4-dict"
 )
 
 sudo dnf remove -y "${DEL_PKGS[@]}"
