@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Mise à jour
+Exec=/home/bloodsplatts/.scripts/update
+Icon=update-notifier
