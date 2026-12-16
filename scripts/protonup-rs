@@ -1,0 +1,2 @@
+#!/bin/sh
+foot -e sh -c "protonup-rs --tool GEProton; echo; echo 'Appuyer sur une touche pour quitter...'; read -sn1"
