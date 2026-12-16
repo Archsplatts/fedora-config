@@ -1,0 +1,13 @@
+#!/bin/bash
+
+SERVICES=(
+  abrt-journal-core abrt-oops abrt-vmcore abrt-xorg abrtd
+  atd mcelog multipathd mdmonitor
+  sssd systemd-homed systemd-homed-activate
+  avahi-daemon avahi-daemon.socket
+  NetworkManager-wait-online ModemManager
+)
+
+for svc in "${SERVICES[@]}"; do
+  sudo systemctl disable --now "$svc" 2>/dev/null || true
+done
