@@ -72,6 +72,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 	"mango"
 	"micro"
 	"mpv"
+	"numlockx"
 	"nwg-look"
 	"papirus-icon-theme"
 	"python3-pip"
