@@ -86,7 +86,7 @@
 
  	"clock": {
 		"locale": "fr_FR.UTF-8",
-		"format": "{:%H:%M}",
+		"format": "{:L%d %b %H:%M}",
 		"tooltip-format": "{calendar}",
 		"tooltip-delay": 0, 
 	          "calendar": {
