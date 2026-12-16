@@ -48,7 +48,7 @@ listview {
     border: 0;
     columns: 1;
     flow: vertical;
-    lines: 8;
+    lines: 6;
     scrollbar: false;
     spacing: 14px;
 }
@@ -64,7 +64,7 @@ mainbox {
 window {
     background-color: rgba(30,30,46,0.90);
     border: 3px;
-    border-color: @blue;
+    border-color: @lavender;
     border-radius: 8px;
     icon-theme: "Papirus";
     modes: "drun";
