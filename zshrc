@@ -15,7 +15,6 @@ alias update="sudo dnf upgrade --refresh"
 #   UTILS
 alias batz="bat $HOME/.zshrc"
 alias c="clear"
-alias cda="yazi /run/media/bloodsplatts/Sauvegarde/Projets/archsplatts/"
 alias cdc="yazi $HOME/.config/"
 alias cdt="cd $HOME/Téléchargements/"
 alias cds="yazi $HOME/.scripts/"
