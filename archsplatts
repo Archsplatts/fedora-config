@@ -101,6 +101,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 	"wl-clipboard"
 	"xarchiver"
 	"xdg-desktop-portal-wlr"
+	"xorg-x11-server-Xwayland"
 	"yazi"
 	"zathura"
 	"zathura-pdf-mupdf"
