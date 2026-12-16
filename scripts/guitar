@@ -1,0 +1,5 @@
+#!/bin/sh
+rhythmbox &
+sleep 1
+/home/bloodsplatts/.opt/Soundshed/soundshed-guitar/soundshed-guitar
+
