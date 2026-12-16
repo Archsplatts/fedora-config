@@ -4,7 +4,7 @@ pip install termdown
 
 # Virtualization
 add gnome-boxes
-sudo usermod -aG libvirt bloodsplatts
+sudo usermod -aG libvirt $USER
 
 # Désactiver un dépôt 
 sudo dnf config-manager setopt _repository_.enabled=0
