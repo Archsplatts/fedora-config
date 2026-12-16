@@ -1,0 +1,14 @@
+Caractère	Signification				Exemple
+
+%A			Jour complet				mercredi
+%a			Jour abrégé					mer.
+%B			Mois complet				décembre
+%b			Mois abrégé					déc.
+%d			Jour du mois (2 chiffres)	16
+%m			Mois en chiffres			12
+%y			Année sur 2 chiffres		26
+%Y			Année sur 4 chiffres		2026
+%H			Heure (00–23)				14
+%M			Minute (00–59)				30
+%S			Seconde (00–59)				45
+%p			AM / PM						PM

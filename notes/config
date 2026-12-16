@@ -1,0 +1,7 @@
+# Termdown
+add python3-pip
+pip install termdown
+
+# Virtualization
+add gnome-boxes
+sudo usermod -aG libvirt bloodsplatts
