@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Scripts
+Exec=foot -e yazi .scripts
+Icon=text-x-script
