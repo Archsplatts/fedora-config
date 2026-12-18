@@ -1,0 +1,14 @@
+#!/bin/bash
+
+OPTIONS="󰖚\n"
+
+CHOSEN=$(echo -e "$OPTIONS" | rofi -dmenu -p "Power Menu" -theme "$HOME/.config/rofi/sun.rasi")
+
+case "$CHOSEN" in
+    "󰖚")
+        $HOME/.scripts/sunrise
+        ;;
+    "")
+        $HOME/.scripts/sunset
+        ;;
+esac
