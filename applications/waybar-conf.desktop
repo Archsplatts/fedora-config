@@ -3,3 +3,5 @@ Type=Application
 Name=Waybar config
 Exec=/home/bloodsplatts/.scripts/waybar-conf
 Icon=cs-panel
+Comment=Configurer waybar
+Categories=Settings
