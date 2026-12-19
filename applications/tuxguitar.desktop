@@ -1,6 +1,7 @@
 [Desktop Entry]
 Type=Application
 Exec=/home/bloodsplatts/.opt/Tuxguitar/tuxguitar.sh
-Name=TuxGuitar
+Name=Guitar Tabs
 Icon=tuxguitar
-Hidden=true
+Categories=Audio
+Comment=Lire et jouer des tablatures
