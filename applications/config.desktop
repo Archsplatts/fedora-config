@@ -3,3 +3,4 @@ Type=Application
 Name=Dotfiles
 Exec=/home/bloodsplatts/.scripts/conf
 Icon=configuration
+Hidden=true
