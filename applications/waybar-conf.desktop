@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Waybar config
+Exec=/home/bloodsplatts/.scripts/waybar-conf
+Icon=cs-panel

@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Rofi config
+Exec=/home/bloodsplatts/.scripts/rofi-conf
+Icon=rofi
