@@ -3,3 +3,5 @@ Type=Application
 Exec=/home/bloodsplatts/.scripts/protonup-rs
 Icon=distributor-logo-steamos
 Name=Protonup-rs
+Categories=Game
+Comment=Mettre à jour Proton GE
