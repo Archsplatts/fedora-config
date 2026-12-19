@@ -1,6 +1,7 @@
 [Desktop Entry]
 Type=Application
 Exec=/home/bloodsplatts/.opt/REAPER/reaper
-Name=Reaper
+Name=Cockos Reaper
 Icon=cockos-reaper
-Hidden=true
+Categories=Audio
+Comment=Digital Audio Workstation
