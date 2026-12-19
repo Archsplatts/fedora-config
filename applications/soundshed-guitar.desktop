@@ -1,6 +1,7 @@
 [Desktop Entry]
 Type=Application
 Exec=/home/bloodsplatts/.opt/Soundshed/soundshed-guitar/soundshed-guitar
-Name=Soundshed Guitar
+Name=Amp
 Icon=guitarix
-Hidden=true
+Categories=Audio
+Comment=Nam loader
