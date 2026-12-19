@@ -1,5 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Scripts
-Exec=foot -e yazi .scripts
+Exec=foot -D .scripts
 Icon=text-x-script
+Categories=System
+Comment=Accéder au dossier des scripts
