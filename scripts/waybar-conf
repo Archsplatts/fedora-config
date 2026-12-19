@@ -1,0 +1,2 @@
+#!/bin/sh
+foot sh -c "yazi $HOME/.config/waybar"
