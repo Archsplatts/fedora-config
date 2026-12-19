@@ -3,3 +3,5 @@ Type=Application
 Name=Rofi config
 Exec=/home/bloodsplatts/.scripts/rofi-conf
 Icon=rofi
+Categories=Settings
+Comment=Configurer rofi
