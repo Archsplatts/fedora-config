@@ -80,6 +80,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}IV.Copie des dotfiles${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
+mkdir -p "$HOME/.config"
 mkdir -p "$HOME/.local/share/applications"
 mkdir -p "$HOME/.local/share/themes"
 mkdir -p "$HOME/.opt"
