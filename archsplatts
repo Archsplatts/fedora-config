@@ -53,6 +53,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 sudo dnf install -y --skip-unavailable "${PKGS[@]}"
 
+sudo systemctl set-default graphical.target
+
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
