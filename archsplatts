@@ -60,7 +60,8 @@ TERM=(
 	"ubuntu-nerd-fonts" "ubuntumono-nerd-fonts" "webkit2gtk4.1"  "xarchiver"  
 )
 
-sudo dnf install -y --skip-unavailable "${APPS[@]}" "${MANGO[@]}" "${TERM[@]}" "${UTILS[@]}"
+sudo dnf install -y --skip-unavailable \
+"${APPS[@]}" "${MANGO[@]}" "${TERM[@]}" "${UTILS[@]}"
 
 sudo systemctl enable sddm
 sudo systemctl set-default graphical.target
