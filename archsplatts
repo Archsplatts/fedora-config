@@ -35,23 +35,32 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}[2/6] Installation des paquets${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
- PKGS=(
-	"bat" "bibata-cursor-theme" "btop" "calcurse" "cliphist" "curl"
-	"discord" "dust" "easytag" "eza" "fastfetch" "flacon" "flameshot"
-	"foot" "galculator" "gamemode" "gammastep" "gnome-disk-utility"
-	"grim" "GTK-NoCSD" "java-25-openjdk" "jq" "kvantum" "lact"
-	"lollypop" "mako" "mangohud" "mango" "micro" "mpv" "nm-connection-editor" 
-	"numlockx" "nwg-look" "papirus-icon-theme" "pavucontrol" "python3-pip" 
-	"qbittorrent" "qt5ct" "qt6ct" "rhythmbox" "rofi" "sddm" "slurp" "starship"
-	"steam" "swaybg" "swaylock" "thunar" "thunar-archive-plugin"
-	"thunar-volman" "thunderbird" "timeshift" "trash-cli"
-	"ubuntu-nerd-fonts" "ubuntumono-nerd-fonts" "waybar" "webkit2gtk4.1"
-	"wev" "wl-clipboard" "xarchiver" "xdg-desktop-portal-wlr"
-	"xorg-x11-server-Xwayland" "yazi" "zathura" "zathura-pdf-mupdf"
-	"zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
+APPS=(
+	"discord" "easytag" "flacon" "galculator" "gnome-disk-utility" "lact"
+	"lollypop" "mpv" "qbittorrent" "rhythmbox" "steam" "thunderbird" 
+	"zathura" "zathura-pdf-mupdf"
 )
 
-sudo dnf install -y --skip-unavailable "${PKGS[@]}"
+MANGO=(
+	"cliphist" "flameshot" "foot" "gammastep" "grim" "mako" "mango" "rofi"
+	"slurp" "swaybg" "swaylock" "thunar" "thunar-archive-plugin"
+	"thunar-volman" "waybar" "wl-clipboard" "xdg-desktop-portal-wlr"
+	"xorg-x11-server-Xwayland"
+)
+
+TERM=(
+	"bat" "btop" "calcurse"	"curl" "dust" "eza" "fastfetch" "micro" "starship"
+	"trash-cli" "wev" "yazi" "zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
+)
+
+ UTILS=(
+	"bibata-cursor-theme" "gamemode" "GTK-NoCSD" "java-25-openjdk" "jq" "kvantum" 
+	"mangohud" "nm-connection-editor" "pavucontrol" "numlockx" "nwg-look" 
+	"papirus-icon-theme"  "python3-pip" "qt5ct" "qt6ct" "sddm" "timeshift"  
+	"ubuntu-nerd-fonts" "ubuntumono-nerd-fonts" "webkit2gtk4.1"  "xarchiver"  
+)
+
+sudo dnf install -y --skip-unavailable "${APPS[@]}" "${MANGO[@]}" "${TERM[@]}" "${UTILS[@]}"
 
 sudo systemctl enable sddm
 sudo systemctl set-default graphical.target
