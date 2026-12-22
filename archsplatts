@@ -63,8 +63,8 @@ TERM=(
 sudo dnf install -y --skip-unavailable \
 "${APPS[@]}" "${MANGO[@]}" "${TERM[@]}" "${UTILS[@]}"
 
-sudo systemctl enable sddm
-sudo systemctl set-default graphical.target
+#sudo systemctl enable sddm
+#sudo systemctl set-default graphical.target
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
