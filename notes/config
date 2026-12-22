@@ -16,3 +16,8 @@ sudo dnf config-manager setopt _repository_.enabled=0
 # Obtenir une liste 
 dnf repoquery --installed-from-repo=rpmfusion-free && dnf repoquery --installed-from-repo=rpmfusion-free-updates
 dnf repoquery --installed-from-repo=terra > $HOME/Notes/terra
+
+# Services
+sudo systemctl disable --now abrt-journal-core abrtd auditd \
+avahi-daemon avahi-daemon.socket bluetooth flatpak-add-fedora-repos \
+lvm2-monitor ModemManager NetworkManager-wait-online
