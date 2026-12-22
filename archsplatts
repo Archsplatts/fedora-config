@@ -36,28 +36,30 @@ echo -e "${JAUNE}II.Installation des paquets${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 APPS=(
-	"discord" "easytag" "flacon" "galculator" "gnome-disk-utility" "lact"
-	"lollypop" "mpv" "qbittorrent" "rhythmbox" "steam" "thunderbird" 
-	"zathura" "zathura-pdf-mupdf"
+	"discord" "easytag" "flacon" "galculator" "gnome-disk-utility" 
+	"lact" "lollypop" "mpv" "qbittorrent" "rhythmbox" "steam" 
+	"thunderbird" "zathura" "zathura-pdf-mupdf"
 )
 
 MANGO=(
-	"cliphist" "flameshot" "foot" "gammastep" "grim" "mako" "mango" "rofi"
-	"slurp" "swaybg" "swaylock" "thunar" "thunar-archive-plugin"
+	"cliphist" "flameshot" "foot" "gammastep" "grim" "mako" "mango" 
+	"rofi" "slurp" "swaybg" "swaylock" "thunar" "thunar-archive-plugin"
 	"thunar-volman" "waybar" "wl-clipboard" "xdg-desktop-portal-wlr"
 	"xorg-x11-server-Xwayland"
 )
 
 TERM=(
-	"bat" "btop" "calcurse"	"curl" "dust" "eza" "fastfetch" "micro" "starship"
-	"trash-cli" "wev" "yazi" "zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
+	"bat" "btop" "calcurse"	"curl" "dust" "eza" "fastfetch" "micro" 
+	"starship" "trash-cli" "wev" "yazi" "zsh" "zsh-autosuggestions" 
+	"zsh-syntax-highlighting"
 )
 
  UTILS=(
-	"bibata-cursor-theme" "dnf-plugins-core" "gamemode" "GTK-NoCSD" "java-25-openjdk" 
-	"jq" "kvantum" "mangohud" "nm-connection-editor" "pavucontrol" "numlockx" "nwg-look" 
-	"papirus-icon-theme"  "python3-pip" "qt5ct" "qt6ct" "sddm" "timeshift"  
-	"ubuntu-nerd-fonts" "ubuntumono-nerd-fonts" "webkit2gtk4.1"  "xarchiver"  
+	"bibata-cursor-theme" "dnf-plugins-core" "gamemode" "GTK-NoCSD" 
+	"java-25-openjdk" "jq" "kvantum" "mangohud" "nm-connection-editor" 
+	"pavucontrol" "numlockx" "nwg-look" "papirus-icon-theme" "python3-pip" 
+	"qt5ct" "qt6ct" "sddm" "timeshift" "ubuntu-nerd-fonts" 
+	"ubuntumono-nerd-fonts" "webkit2gtk4.1"  "xarchiver"  
 )
 
 sudo dnf install -y --skip-unavailable \
