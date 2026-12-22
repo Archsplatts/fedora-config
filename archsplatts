@@ -54,8 +54,8 @@ TERM=(
 )
 
  UTILS=(
-	"bibata-cursor-theme" "gamemode" "GTK-NoCSD" "java-25-openjdk" "jq" "kvantum" 
-	"mangohud" "nm-connection-editor" "pavucontrol" "numlockx" "nwg-look" 
+	"bibata-cursor-theme" "dnf-plugins-core" "gamemode" "GTK-NoCSD" "java-25-openjdk" 
+	"jq" "kvantum" "mangohud" "nm-connection-editor" "pavucontrol" "numlockx" "nwg-look" 
 	"papirus-icon-theme"  "python3-pip" "qt5ct" "qt6ct" "sddm" "timeshift"  
 	"ubuntu-nerd-fonts" "ubuntumono-nerd-fonts" "webkit2gtk4.1"  "xarchiver"  
 )
@@ -72,7 +72,6 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}III.Brave Origin${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
-sudo dnf install dnf-plugins-core
 sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
 sudo dnf install brave-origin
 
