@@ -6,20 +6,21 @@ export MICRO_TRUECOLOR=1
 alias add="sudo dnf install -y"
 alias clean="sudo dnf autoremove"
 alias del="sudo dnf remove"
-alias dcu="dnf check-update"
 alias info="dnf info"
 alias list="dnf repoquery --userinstalled > $HOME/Notes/pkgs"
 alias search="dnf search"
 alias update="sudo dnf upgrade --refresh"
 
 #   UTILS
-alias batz="bat $HOME/.zshrc"
 alias c="clear"
+alias cda="yazi /run/media/bloodsplatts/Sauvegarde/Projets/archsplatts/"
 alias cdc="yazi $HOME/.config/"
+alias cds="cd $HOME/.scripts/"
 alias cdt="cd $HOME/Téléchargements/"
-alias cds="yazi $HOME/.scripts/"
+alias class="xprop | grep WM_CLASS"
 alias ff="fastfetch"
 alias fm="yazi"
+alias g="git clone https://github.com/Archsplatts/fedora-config"
 alias ls="eza --icons --group-directories-first"
 alias rm="trash -v"
 alias svl="systemctl list-unit-files --state=enabled"
@@ -27,7 +28,7 @@ alias update-grub="sudo grub2-mkconfig -o /boot/grub2/grub.cfg"
 alias wipe="cliphist wipe && rm -r $HOME/.cache/cliphist/db"
 alias zshrc="micro $HOME/.zshrc && source $HOME/.zshrc"
 
-## History file for zsh
+## Zsh history
 HISTFILE=~/.zsh_history
 HISTSIZE=10000
 SAVEHIST=10000
