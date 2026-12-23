@@ -37,8 +37,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 APPS=(
 	"discord" "easytag" "flacon" "galculator" "gnome-disk-utility" 
-	"lact" "lollypop" "mpv" "qbittorrent" "rhythmbox" "steam" 
-	"thunderbird" "zathura" "zathura-pdf-mupdf"
+	"lact" "lollypop" "mpv" "qbittorrent" "rhythmbox" "ristretto" 
+	"steam" "thunderbird" "zathura" "zathura-pdf-mupdf"
 )
 
 MANGO=(
@@ -66,8 +66,8 @@ TERM=(
 sudo dnf install -y --skip-unavailable \
 "${APPS[@]}" "${MANGO[@]}" "${TERM[@]}" "${UTILS[@]}"
 
-#sudo systemctl enable sddm
-#sudo systemctl set-default graphical.target
+sudo systemctl enable sddm
+sudo systemctl set-default graphical.target
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
@@ -125,7 +125,7 @@ DEL_PKGS=(
 	"system-config-printer-udev" "transmission" "xfburn" "xfce4-dict"
 )
 
-sudo dnf remove -y "${DEL_PKGS[@]}"
+#sudo dnf remove -y "${DEL_PKGS[@]}"
 sudo dnf autoremove -y
 
 cd "$HOME"
