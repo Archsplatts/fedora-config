@@ -12,9 +12,9 @@ case "$CHOSEN" in
         systemctl reboot
         ;;
 	"")
-		loginctl lock-session
+		swaylock
 		;;
     "󰍃")
-        cosmic-osd log-out
+        pkill mango
         ;;
 esac
