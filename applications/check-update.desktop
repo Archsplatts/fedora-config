@@ -2,6 +2,6 @@
 Type=Application
 Name=Check update
 Exec=/home/bloodsplatts/.scripts/check-update
-Icon=update-notifier
+Icon=mintupdate-checking
 Categories=System
 Comment=Recherche de mises à jour
