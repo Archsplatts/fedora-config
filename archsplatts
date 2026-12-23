@@ -45,7 +45,7 @@ MANGO=(
 	"cliphist" "flameshot" "foot" "gammastep" "grim" "mako" "mango" 
 	"rofi" "slurp" "swaybg" "swaylock" "thunar" "thunar-archive-plugin"
 	"thunar-volman" "waybar" "wl-clipboard" "xdg-desktop-portal-wlr"
-	"xorg-x11-server-Xwayland"
+	"xfce-polkit" "xorg-x11-server-Xwayland"
 )
 
 TERM=(
