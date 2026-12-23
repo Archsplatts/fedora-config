@@ -55,8 +55,9 @@ TERM=(
 )
 
  UTILS=(
-	"bibata-cursor-theme" "dnf-plugins-core" "gamemode" "GTK-NoCSD" 
-	"java-25-openjdk" "jq" "kvantum" "mangohud" "nm-connection-editor" 
+	"bibata-cursor-theme" "dnf-plugins-core" "gamemode" 
+	"google-noto-color-emoji-fonts" "GTK-NoCSD" "java-25-openjdk" 
+	"jq" "kvantum" "mangohud" "nm-connection-editor" 
 	"pavucontrol" "numlockx" "nwg-look" "papirus-icon-theme" 
 	"python3-pip" "qt5ct" "qt6ct" "sddm" "timeshift" 
 	"ubuntu-nerd-fonts" "ubuntumono-nerd-fonts" "webkit2gtk4.1" 
