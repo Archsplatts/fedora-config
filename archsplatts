@@ -115,18 +115,6 @@ sudo cp -r src/* /usr/share/icons/Papirus
 chmod u+x "$HOME/.scripts/papirus-folders"
 "$HOME/.scripts/papirus-folders" -C cat-mocha-blue
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}VI.Debloat & nettoyage${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
-
-DEL_PKGS=(
-	"asunder" "atril" "catfish" "claws-mail" "cups" "cups-pk-helper"
-	"dnfdragora" "dnfdragoraupdater" "firefox" "flatpak" "geany"
-	"gparted" "PackageKit" "parole" "pidgin" "system-config-printer"
-	"system-config-printer-udev" "transmission" "xfburn" "xfce4-dict"
-)
-
-#sudo dnf remove -y "${DEL_PKGS[@]}"
 sudo dnf autoremove -y
 
 cd "$HOME"
