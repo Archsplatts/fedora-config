@@ -1,0 +1,17 @@
+# Mettre à jour le système
+sudo dnf upgrade --refresh
+sudo reboot
+
+# Télécharger les paquets de la nouvelle version
+sudo dnf system-upgrade download --releasever=46 \
+--disablerepo=rpmfusion-free --disablerepo=terra
+
+# (si dépendances non résolues)
+sudo dnf system-upgrade download --releasever=46 \ 
+--disablerepo=rpmfusion-free --disablerepo=terra --allowerasing
+
+# Redémarre la machine sur un environemment spécial
+sudo dnf offline reboot
+
+# Mise à jour des dépots tiers
+sudo dnf upgrade --refresh   
