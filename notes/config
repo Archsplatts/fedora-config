@@ -2,6 +2,10 @@
 [main]
 max_parallel_downloads=10
 
+# /etc/fstab
+default,noatime (/ & /boot)
+sudo systemctl daemon-reload
+
 # Termdown
 add python3-pip
 pip install termdown
