@@ -1,4 +1,5 @@
 [Desktop Entry]
+Hidden=true
 Type=Application
 Name=Check update
 Exec=/home/bloodsplatts/.scripts/check-update
