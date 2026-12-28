@@ -25,13 +25,14 @@ alias ls="eza --icons --group-directories-first"
 alias rm="trash -v"
 alias svl="systemctl list-unit-files --state=enabled"
 alias update-grub="sudo grub2-mkconfig -o /boot/grub2/grub.cfg"
+alias window="mmsg get all-clients | jq ."
 alias wipe="cliphist wipe && rm -r $HOME/.cache/cliphist/db"
 alias zshrc="micro $HOME/.zshrc && source $HOME/.zshrc"
 
 ## Zsh history
 HISTFILE=~/.zsh_history
-HISTSIZE=10000
-SAVEHIST=10000
+HISTSIZE=2000
+SAVEHIST=2000
 setopt HIST_IGNORE_ALL_DUPS
 
 bindkey '^[[3~' delete-char
