@@ -44,7 +44,7 @@ MANGO=(
 	"xdg-desktop-portal-wlr" "xfce-polkit" "xorg-x11-server-Xwayland"
 )
 
-TERM=(
+TERM_PKGS=(
 	"bat" "btop" "calcurse"	"curl" "dust" "eza" "fastfetch" "micro" 
 	"starship" "trash-cli" "wev" "yazi" "zsh" "zsh-autosuggestions" 
 	"zsh-syntax-highlighting"
@@ -61,7 +61,7 @@ TERM=(
 )
 
 sudo dnf install -y --skip-unavailable \
-"${APPS[@]}" "${MANGO[@]}" "${TERM[@]}" "${UTILS[@]}"
+"${APPS[@]}" "${MANGO[@]}" "${TERM_PKGS[@]}" "${UTILS[@]}"
 
 sudo systemctl enable sddm
 sudo systemctl set-default graphical.target
