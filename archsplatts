@@ -18,23 +18,18 @@ echo -e "${VERT}                              ▀                          ${NC}
 echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts pour Fedora!${NC}\n"
 
 if [ -t 0 ]; then
-    read -p "Appuyez sur Entrée pour continuer... "
+    read -p "Appuyer sur Entrée pour continuer...";echo
 fi   
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}I.RPM Fusion & Terra${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> RPM Fusion & Terra${NC}\n"
 
 sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm 
 sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
 sudo dnf upgrade --refresh
 sudo dnf swap ffmpeg-free ffmpeg --allowerasing
-sudo dnf install @multimedia --setopt=install_weak_deps=False --exclude=PackageKit-gstreamer-plugin
-echo
+sudo dnf install @multimedia --setopt=install_weak_deps=False --exclude=PackageKit-gstreamer-plugin;echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}II.Installation des paquets${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Installation des paquets...${NC}\n"
 
 APPS=(
 	"discord" "easytag" "flacon" "galculator" "gnome-disk-utility" 
@@ -71,20 +66,14 @@ sudo dnf install -y --skip-unavailable \
 sudo systemctl enable sddm
 sudo systemctl set-default graphical.target
 
-chsh -s /bin/zsh || echo "Changez le shell manuellement"
-echo
+chsh -s /bin/zsh || echo "Changez le shell manuellement"; echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}III.Brave Origin${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Brave Origin${NC}\n"
 
 sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
-sudo dnf install brave-origin
-echo
+sudo dnf install brave-origin; echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}IV.Copie des dotfiles${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Copie des dotfiles...${NC}\n"
 
 mkdir -p "$HOME/.config"
 mkdir -p "$HOME/.local/share/applications"
@@ -106,12 +95,9 @@ cp zshrc "$HOME/.zshrc"
 
 chmod u+x "$HOME/.config/mango/autostart"
 chmod u+x "$HOME/.config/rofi/scripts"/*
-chmod u+x "$HOME/.scripts"/*
-echo
+chmod u+x "$HOME/.scripts"/*; echo 
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}V.Catppuccin papirus folders${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Catppuccin papirus folders${NC}\n"
 
 git clone https://github.com/catppuccin/papirus-folders.git
 cd papirus-folders
@@ -122,12 +108,8 @@ chmod u+x "$HOME/.scripts/papirus-folders"
 sudo dnf autoremove -y
 
 cd "$HOME"
-rm -rf "$HOME/fedora-config"
-echo
+rm -rf "$HOME/fedora-config"; echo
 
-echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
-echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
-echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
+echo -e "${VERT}>>> Installation terminée avec succès!${NC}\n"
 
-echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
-echo
+echo -e "${JAUNE}  Redémarrer le système pour appliquer tous les changements.${NC}\n"
