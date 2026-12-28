@@ -66,9 +66,9 @@ sudo dnf install -y --skip-unavailable \
 sudo systemctl enable sddm
 sudo systemctl set-default graphical.target
 
-chsh -s /bin/zsh || echo "Changez le shell manuellement"; echo
-
 xdg-user-dirs-update
+
+chsh -s /bin/zsh || echo "Changez le shell manuellement"; echo
 
 echo -e "${JAUNE}>>> Brave Origin${NC}\n"
 
