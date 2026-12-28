@@ -57,7 +57,7 @@ TERM_PKGS=(
 	"pavucontrol" "numlockx" "nwg-look" "papirus-icon-theme" 
 	"python3-pip" "qt5ct" "qt6ct" "sddm" "timeshift" 
 	"ubuntu-nerd-fonts" "ubuntumono-nerd-fonts" "webkit2gtk4.1" 
-	"xarchiver"  
+	"xarchiver" "xdg-user-dirs"  
 )
 
 sudo dnf install -y --skip-unavailable \
@@ -67,6 +67,8 @@ sudo systemctl enable sddm
 sudo systemctl set-default graphical.target
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"; echo
+
+xdg-user-dirs-update
 
 echo -e "${JAUNE}>>> Brave Origin${NC}\n"
 
