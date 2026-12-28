@@ -1,4 +1,5 @@
 [Desktop Entry]
+Hidden=true
 Type=Application
 Exec=/home/bloodsplatts/.opt/REAPER/reaper
 Name=Cockos Reaper
