@@ -30,6 +30,7 @@ sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/t
 sudo dnf upgrade --refresh
 sudo dnf swap ffmpeg-free ffmpeg --allowerasing
 sudo dnf install @multimedia --setopt=install_weak_deps=False --exclude=PackageKit-gstreamer-plugin
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}II.Installation des paquets${NC}"
@@ -71,6 +72,7 @@ sudo systemctl enable sddm
 sudo systemctl set-default graphical.target
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}III.Brave Origin${NC}"
@@ -78,6 +80,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
 sudo dnf install brave-origin
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}IV.Copie des dotfiles${NC}"
@@ -104,6 +107,7 @@ cp zshrc "$HOME/.zshrc"
 chmod u+x "$HOME/.config/mango/autostart"
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}V.Catppuccin papirus folders${NC}"
@@ -119,9 +123,11 @@ sudo dnf autoremove -y
 
 cd "$HOME"
 rm -rf "$HOME/fedora-config"
+echo
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
 echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
 echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
 
 echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
+echo
