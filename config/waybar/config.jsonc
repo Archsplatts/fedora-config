@@ -12,7 +12,6 @@
 	"modules-right": [
 		"tray",
 		"pulseaudio",
-		"custom/twitch",
 		"network",
 		"clock" ],
 
