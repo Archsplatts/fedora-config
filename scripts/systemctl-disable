@@ -1,8 +1,9 @@
 #!/bin/bash
 
 SERVICES=(
-	auditd avahi-daemon avahi-daemon.socket sshd systemd-homed
-	NetworkManager-wait-online
+	auditd audit-rules avahi-daemon avahi-daemon.socket fips-crypto-policy-overlay 
+	iscsi-onboot iscsi-starter iscsid.socket iscsiuio.socket lvm2-monitor lvm2-lvmpolld.socket 
+	mdmonitor NetworkManager-wait-online sshd systemd-homed
 )
 
 for svc in "${SERVICES[@]}"; do
