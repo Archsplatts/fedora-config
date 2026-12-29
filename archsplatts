@@ -92,6 +92,8 @@ cp -r "applications"/* "$HOME/.local/share/applications/"
 cp -r "config"/* "$HOME/.config/"
 cp -r "notes"/* "$HOME/Notes/"
 cp -r "scripts"/* "$HOME/.scripts/"
+sudo cp -r "sddm/catppuccin-mocha-lavender" "/usr/share/sddm/themes/"
+sudo cp "sddm/sddm.conf" "/etc/"
 cp crane.png "$HOME/Images/Wallpapers/"
 cp zshrc "$HOME/.zshrc"
 
