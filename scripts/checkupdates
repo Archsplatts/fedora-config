@@ -1,0 +1,10 @@
+#!/bin/bash
+
+updates=$(dnf check-update --quiet 2>/dev/null | grep -v "^$" | wc -l)
+
+if [ "$updates" -gt 0 ]; then
+        
+    echo "{\"text\": \"$updates\", \"class\": \"has-updates\"}"
+else
+    echo "{\"text\": \"\", \"class\": \"updated\"}"
+fi   
