@@ -2,6 +2,8 @@
 sudo dnf upgrade --refresh
 sudo reboot
 
+# Sauvegarde timeshift
+
 # Télécharger les paquets de la nouvelle version
 sudo dnf system-upgrade download --releasever=46 \
 --disablerepo=rpmfusion-free --disablerepo=terra
