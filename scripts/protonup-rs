@@ -9,7 +9,7 @@ echo -e "${JAUNE}=== Recherche de mise à jour Proton GE ===${NC}\n"
 protonup-rs --tool GEProton 
 echo
 
-echo -e "${VERT}>>> Appuyer sur une touche pour quitter...{NC}\n" 
+echo -e "${VERT}>>> Appuyer sur une touche pour quitter...${NC}\n" 
 
 read -sn1
 echo
