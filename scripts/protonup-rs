@@ -7,7 +7,7 @@ VERT='\033[1;32m'
 echo
 echo -e "${VERT}=== Mise à jour des outils de compatibilité gaming ===${NC}\n"
 
-echo -e "${JAUNE}=== Recherche de mise à jour Proton GE ===${NC}\n"
+echo -e "${JAUNE}>>> Recherche de mise à jour Proton GE...${NC}\n"
 
 protonup-rs --tool GEProton 
 echo
