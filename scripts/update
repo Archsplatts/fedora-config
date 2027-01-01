@@ -8,15 +8,9 @@ echo
 echo -e "${VERT}=== Script de mise à jour Fedora ===${NC}\n"
 
 echo -e "${JAUNE}>>> Recherche de mises à jour...${NC}\n"
-
-dnf check-update -q > /dev/null 2>&1
-if [ $? -eq 100 ]; then
-    echo -e "${JAUNE}>>> Mises à jour disponibles...${NC}\n"
-    sudo dnf upgrade --refresh -y
-    echo
-else
-    echo -e "${JAUNE}>>> À jour, rien à faire.${NC}\n"
-fi
+sudo dnf upgrade --refresh -y
+pkill -SIGRTMIN+1 waybar 
+echo
 
 echo -e "${VERT}>>> Terminé, appuyer sur une touche pour quitter...${NC}\n"
 read -sn1
